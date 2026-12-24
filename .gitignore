@@ -1,0 +1,14 @@
+# runtime output of the script
+/reports/
+/.phone-address
+
+# adb downloaded automatically on first run
+/tools/platform-tools/
+/tools/platform-tools.zip
+
+# optional local APKs (opencamera.apk etc.)
+/tools/*.apk
+
+# windows junk
+Thumbs.db
+Desktop.ini
